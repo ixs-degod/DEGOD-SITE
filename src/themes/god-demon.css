@@ -1,0 +1,18 @@
+/* God & Demon Theme */
+[data-theme='god-demon'] {
+  --bg-primary: #0a0505;
+  --bg-secondary: #1a0a0a;
+  --bg-card: rgba(25, 10, 10, 0.85);
+  --text-primary: #f5f0f0;
+  --text-secondary: #c0a0a0;
+  --accent-primary: #e62e2e;
+  --accent-primary-hover: #ff4d4d;
+  --accent-secondary: #ffd700;
+  --accent-secondary-hover: #ffea00;
+  --border-color: rgba(230, 46, 46, 0.35);
+  --card-border: 1px solid rgba(255, 215, 0, 0.18);
+  --gradient-bg: linear-gradient(160deg, #0a0505 0%, #200808 50%, #0a0a1a 100%);
+  --gradient-accent: linear-gradient(90deg, #e62e2e 0%, #ffd700 100%);
+  --theme-bg-image: url('/src/assets/god_demon_bg.png');
+  color-scheme: dark;
+}

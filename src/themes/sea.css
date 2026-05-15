@@ -1,0 +1,18 @@
+/* Sea Theme */
+[data-theme='sea'] {
+  --bg-primary: #041221;
+  --bg-secondary: #0a2440;
+  --bg-card: rgba(8, 30, 60, 0.82);
+  --text-primary: #e0f2fe;
+  --text-secondary: #90caf9;
+  --accent-primary: #38bdf8;
+  --accent-primary-hover: #7dd3fc;
+  --accent-secondary: #0ea5e9;
+  --accent-secondary-hover: #0284c7;
+  --border-color: rgba(56, 189, 248, 0.3);
+  --card-border: 1px solid rgba(14, 165, 233, 0.25);
+  --gradient-bg: linear-gradient(180deg, #0a4a7a 0%, #041221 60%, #010d18 100%);
+  --gradient-accent: linear-gradient(90deg, #0ea5e9 0%, #38bdf8 100%);
+  --theme-bg-image: url('/src/assets/sea_bg.png');
+  color-scheme: dark;
+}
